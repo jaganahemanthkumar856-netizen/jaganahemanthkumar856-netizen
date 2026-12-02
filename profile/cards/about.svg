@@ -1,2 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1152" viewBox="0 0 1280 1152" style="background:#0F1012; border:1px solid #26292E; border-radius:18px; overflow:hidden; display:block;">
-<rect x="0" y="0" width="1280" height="1152" fill="#0F1012"/><rect x="0" y="0" width="1280" height="80" fill="#26292E"/><text x="40" y="50" font-family="ui-monospace, monospace" font-size="24" font-weight="500" fill="#8FD694" text-anchor="start" dominant-baseline="middle" letter-spacing="0">online · usually replies in a commit</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="420" viewBox="0 0 850 420" style="background:#0F1012; border:1px solid #26292E; border-radius:18px; overflow:hidden; display:block;">
+<style>
+  @keyframes fade { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+  @keyframes scan { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+  @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+</style>
+<rect x="0" y="0" width="850" height="420" fill="#0F1012" rx="0" /><rect x="0" y="0" width="850" height="60" fill="#26292E" rx="0" /><circle cx="30" cy="30" r="6" fill="#8FD694"><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/></circle><text x="50" y="30" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="500" fill="#A29C94" text-anchor="start" dominant-baseline="middle" letter-spacing="0" >online · usually replies in a commit</text>
+        <g opacity="0">
+          <rect x="40" y="100" width="360" height="45" rx="12" fill="#26292E" />
+          <text x="60" y="123" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">What do you work on?</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.0s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="0.0s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="450" y="160" width="360" height="45" rx="12" fill="#FF8A3D" />
+          <text x="470" y="183" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">AI/ML, Computer Vision & Automation</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.5s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="1.5s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="40" y="220" width="360" height="45" rx="12" fill="#26292E" />
+          <text x="60" y="243" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Core tech stack?</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="3.0s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="3.0s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="450" y="280" width="360" height="45" rx="12" fill="#FF8A3D" />
+          <text x="470" y="303" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Python, TensorFlow, PyTorch, OpenCV</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="4.5s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="4.5s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="40" y="340" width="360" height="45" rx="12" fill="#26292E" />
+          <text x="60" y="363" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Current focus?</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="6.0s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="6.0s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="450" y="400" width="360" height="45" rx="12" fill="#FF8A3D" />
+          <text x="470" y="423" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Production-grade AI & Document OCR</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="7.5s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="7.5s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="40" y="460" width="360" height="45" rx="12" fill="#26292E" />
+          <text x="60" y="483" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Looking to collaborate?</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="9.0s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="9.0s" fill="freeze" />
+        </g>
+        
+        <g opacity="0">
+          <rect x="450" y="520" width="360" height="45" rx="12" fill="#FF8A3D" />
+          <text x="470" y="543" font-family="system-ui" font-size="16" fill="white" dominant-baseline="middle">Open source ML projects & AI tools</text>
+          <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="10.5s" fill="freeze" />
+          <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.5s" begin="10.5s" fill="freeze" />
+        </g>
+        </svg>

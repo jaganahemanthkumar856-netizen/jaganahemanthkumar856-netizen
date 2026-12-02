@@ -1,2 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1152" viewBox="0 0 1280 1152" style="background:#0F1012; border:1px solid #26292E; border-radius:18px; overflow:hidden; display:block;">
-<rect x="0" y="0" width="1280" height="1152" fill="#0F1012"/><text x="640.0" y="92.16" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#F3EEE6" text-anchor="middle" dominant-baseline="middle" letter-spacing="0">Featured Projects</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="420" viewBox="0 0 850 420" style="background:#0F1012; border:1px solid #26292E; border-radius:18px; overflow:hidden; display:block;">
+<style>
+  @keyframes fade { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+  @keyframes scan { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+  @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+</style>
+<rect x="0" y="0" width="850" height="420" fill="#0F1012" rx="0" /><text x="425.0" y="50" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#F3EEE6" text-anchor="middle" dominant-baseline="middle" letter-spacing="0" >Featured Projects</text>
+        <g transform="translate(40, 100)">
+          <rect x="0" y="0" width="370" height="110" rx="16" fill="#26292E" stroke="#FF8A3D" stroke-width="1" />
+          <rect x="0" y="0" width="10" height="110" rx="5" fill="#FF8A3D" />
+          <text x="25" y="40" font-family="system-ui" font-size="20" fill="white" font-weight="700" text-anchor="start">SMART_ATM</text>
+          <text x="25" y="70" font-family="system-ui" font-size="14" fill="#A29C94" text-anchor="start">ATM Cheque Deposit with OCR</text>
+          <text x="345" y="90" font-family="ui-monospace" font-size="14" fill="#FF8A3D" font-weight="800" text-anchor="end">Python</text>
+        </g>
+        
+        <g transform="translate(440, 100)">
+          <rect x="0" y="0" width="370" height="110" rx="16" fill="#26292E" stroke="#FF9EB1" stroke-width="1" />
+          <rect x="0" y="0" width="10" height="110" rx="5" fill="#FF9EB1" />
+          <text x="25" y="40" font-family="system-ui" font-size="20" fill="white" font-weight="700" text-anchor="start">FaceAttend</text>
+          <text x="25" y="70" font-family="system-ui" font-size="14" fill="#A29C94" text-anchor="start">AI Face-Rec Attendance System</text>
+          <text x="345" y="90" font-family="ui-monospace" font-size="14" fill="#FF9EB1" font-weight="800" text-anchor="end">ML/CV</text>
+        </g>
+        
+        <g transform="translate(40, 240)">
+          <rect x="0" y="0" width="370" height="110" rx="16" fill="#26292E" stroke="#8FD694" stroke-width="1" />
+          <rect x="0" y="0" width="10" height="110" rx="5" fill="#8FD694" />
+          <text x="25" y="40" font-family="system-ui" font-size="20" fill="white" font-weight="700" text-anchor="start">DailyPractice</text>
+          <text x="25" y="70" font-family="system-ui" font-size="14" fill="#A29C94" text-anchor="start">Algo & Data Structures Repo</text>
+          <text x="345" y="90" font-family="ui-monospace" font-size="14" fill="#8FD694" font-weight="800" text-anchor="end">Java</text>
+        </g>
+        
+        <g transform="translate(440, 240)">
+          <rect x="0" y="0" width="370" height="110" rx="16" fill="#26292E" stroke="#FFD45C" stroke-width="1" />
+          <rect x="0" y="0" width="10" height="110" rx="5" fill="#FFD45C" />
+          <text x="25" y="40" font-family="system-ui" font-size="20" fill="white" font-weight="700" text-anchor="start">ChatBot</text>
+          <text x="25" y="70" font-family="system-ui" font-size="14" fill="#A29C94" text-anchor="start">Deep Learning NLP Assistant</text>
+          <text x="345" y="90" font-family="ui-monospace" font-size="14" fill="#FFD45C" font-weight="800" text-anchor="end">TensorFlow</text>
+        </g>
+        </svg>

@@ -2,38 +2,56 @@
 
 > AI | Machine Learning | Deep Learning | Python Developer
 
-## 🚀 Profile Dashboard
+## 🚀 Professional Developer Dashboard
 
-![header](profile/cards/header.svg)
+<p align="center">
+  <img src="profile/cards/header.svg" width="100%" />
+</p>
 
-![about](profile/cards/about.svg)
+<p align="center">
+  <img src="profile/cards/about.svg" width="100%" />
+</p>
 
-![tech-stack](profile/cards/tech-stack.svg)
+<p align="center">
+  <img src="profile/cards/tech-stack.svg" width="100%" />
+</p>
 
-![tetris](profile/cards/tetris.svg)
+<p align="center">
+  <img src="profile/cards/stats.svg" width="100%" />
+</p>
 
-![activity](profile/cards/activity.svg)
+<p align="center">
+  <img src="profile/cards/streak.svg" width="100%" />
+</p>
 
-![trophies](profile/cards/trophies.svg)
+<p align="center">
+  <img src="profile/cards/tetris.svg" width="100%" />
+</p>
 
-![achievements](profile/cards/achievements.svg)
+<p align="center">
+  <img src="profile/cards/activity.svg" width="100%" />
+</p>
 
-![competitive](profile/cards/competitive.svg)
+<p align="center">
+  <img src="profile/cards/trophies.svg" width="100%" />
+</p>
 
-![projects](profile/cards/projects.svg)
+<p align="center">
+  <img src="profile/cards/achievements.svg" width="100%" />
+</p>
 
-![links](profile/cards/links.svg)
+<p align="center">
+  <img src="profile/cards/competitive.svg" width="100%" />
+</p>
 
-<div style="display:flex;gap:10px">
-![stats](profile/cards/stats.svg width="49%")
-![streak](profile/cards/streak.svg width="49%")
-</div>
+<p align="center">
+  <img src="profile/cards/projects.svg" width="100%" />
+</p>
 
-## 📫 Contact
-
-- **GitHub:** [github.com/jaganahemanthkumar856-netizen](https://github.com/jaganahemanthkumar856-netizen)
-- **Location:** India
+<p align="center">
+  <img src="profile/cards/links.svg" width="100%" />
+</p>
 
 ---
 
-*Generated with animated SVG cards*
+*Generated with animated SVG cards powered by Python*
