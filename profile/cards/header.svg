@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0 0 1280 1280" style="background:#0F1012; border:1px solid #26292E; border-radius:18px; overflow:hidden; display:block;">
+<rect x="0" y="0" width="1280" height="1280" fill="#0F1012"/>
+    <g transform="translate(281.6,435.20000000000005):">
+      <circle cx="0" cy="0" r="180" fill="none" stroke="#FF8A3D"
+              stroke-width="8" transform="rotate(0)">
+        <animate attributeName="transform" type="rotate" values="0;360"
+                 dur="20s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="704.0" y="179.20000000000002" font-family="ui-monospace, monospace" font-size="28" font-weight="500" fill="#FF8A3D" text-anchor="start" dominant-baseline="middle" letter-spacing="0">~/github $ whoami</text><text x="704.0" y="281.6" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#F3EEE6" text-anchor="start" dominant-baseline="middle" letter-spacing="0">Hemanth Kumar Jagana</text><text x="704.0" y="384.0" font-family="system-ui, sans-serif" font-size="28" font-weight="500" fill="#A29C94" text-anchor="start" dominant-baseline="middle" letter-spacing="0">AI | Machine Learning | Deep Learning | Python Developer</text></svg>
